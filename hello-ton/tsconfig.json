@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "es2025",
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "module": "commonjs",
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "strict": true,
+  },
+  "include": ["./src/"],
+  "exclude": ["node_modules"]
+}
